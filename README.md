@@ -1,6 +1,6 @@
 # Product Service — Spring Boot REST API
 
-![CI](https://github.com/abubini/product-servicec/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/abubini/Product_Service/actions/workflows/ci.yml/badge.svg)
 
 ## Overview
 
